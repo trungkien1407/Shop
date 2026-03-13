@@ -44,7 +44,7 @@ namespace Shop.DAL
             using (IDbConnection conn = DatabaseHelper.GetConnection())
             {
                 string sql = @"
-                    SELECT p.Name AS TenSP, d.Quantity AS SoLuong, d.SellPrice AS DonGia, d.TotalCost AS ThanhTien
+                    SELECT p.Name AS TenSP, d.Quantity AS SoLuong, d.SellPrice AS DonGia
                     FROM InvoiceDetail d
                     INNER JOIN Product p ON d.ProductId = p.Id
                     WHERE d.InvoiceId = @Id";

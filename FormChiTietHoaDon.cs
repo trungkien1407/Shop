@@ -80,7 +80,7 @@ namespace Shop
                     string tenSP = item.TenSP?.ToString();
                     int soLuong = item.SoLuong != null ? Convert.ToInt32(item.SoLuong) : 0;
                     decimal donGia = item.DonGia != null ? Convert.ToDecimal(item.DonGia) : 0;
-                    decimal thanhTien = item.ThanhTien != null ? Convert.ToDecimal(item.ThanhTien) : 0;
+                    decimal thanhTien = donGia * soLuong;
 
                     sb.AppendLine(tenSP);
                     sb.AppendLine($"{soLuong} x {donGia:N0}".PadRight(20) + $"{thanhTien:N0}".PadLeft(14));

@@ -75,9 +75,7 @@ namespace Shop.DAL
                         SellPrice = @SellPrice,
                         MinStock = @MinStock,
                         isActive = @isActive,
-                        ImagePath = @ImagePath,
-                                     
-
+                        ImagePath = @ImagePath
                     WHERE Id = @Id";
 
                 int rows = db.Execute(sql, product);

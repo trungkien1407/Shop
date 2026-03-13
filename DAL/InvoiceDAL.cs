@@ -125,6 +125,7 @@ namespace Shop.DAL
                             }
                         }
 
+
                         trans.Commit();
                         return true;
                     }

@@ -408,6 +408,8 @@ namespace Shop
 
                     if (result.IsSuccess)
                     {
+                        _productBLL.Refresh();
+
                         // IN HÓA ĐƠN NẾU ĐƯỢC CHECK
                         if (frm.RequirePrint)
                         {
